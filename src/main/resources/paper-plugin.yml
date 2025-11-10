@@ -1,0 +1,4 @@
+name: HelpOP
+version: '1.0'
+main: nl.itsmejasperr.helpOP.HelpOP
+api-version: '1.21'

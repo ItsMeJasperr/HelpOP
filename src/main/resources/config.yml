@@ -1,0 +1,14 @@
+helpop-send: "<green>Je helpop is succesvol verzonden.</green>"
+helpop-message: "<gradient:#ff4e50:#fc913a><bold>Helpop</bold></gradient> <gray>|</gray> <white>%player%</white> <gray>→</gray> <yellow>%message%</yellow>"
+helpop-blocked: "<red>Je kunt momenteel geen helpop gebruiken. Wacht nog <white>%time%</white>.</red>"
+
+helpop-ban-player: "<red>Je bent verbannen van de helpop voor <white>%time%</white>.</red>"
+helpop-ban-staff: "<white>%target%</white> <gray>is verbannen voor</gray> <white>%time%</white> <gray>door</gray> <white>%player%</white> <gray>(</gray><red>%strike%x</red><gray>)</gray>"
+
+helpop-unban-player: "<green>Je helpop-ban is opgeheven. Je kunt het weer gebruiken!</green>"
+helpop-unban-staff: "<white>%player%</white> <gray>heeft de helpop-ban van</gray> <white>%target%</white> <gray>opgeheven.</gray>"
+
+helpop-noban: "<red>%target% heeft geen ban."
+helpop-alreadyban: "<red>%target% is nog verbannen voor %time%."
+
+no-player: "<red>Geen speler gevonden."
